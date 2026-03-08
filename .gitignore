@@ -1,0 +1,24 @@
+# Datasets
+LJSpeech-1.1/
+data/*.csv
+
+# Training outputs
+work_dir/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large downloads
+Miniconda3-latest-Linux-x86_64.sh
+
+# Artifacts/Temp
+tmp/
+.gemini/

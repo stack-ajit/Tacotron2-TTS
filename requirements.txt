@@ -1,0 +1,10 @@
+torch
+torchaudio
+librosa
+pandas
+matplotlib
+transformers
+accelerate
+scikit-learn
+numpy
+scipy
